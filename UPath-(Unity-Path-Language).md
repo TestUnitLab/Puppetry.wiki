@@ -1,6 +1,6 @@
 UPath gives ability to find a GameObject with more complex expression, with more complex dependencies.
 
-Root element is considered "Main Canvas" as it was. So all futher search is started from "Main Canvas" element.
+First element will be define as root element and it should be active. All futher search is started from the element.
 
 **## Structure of expression:**
 
