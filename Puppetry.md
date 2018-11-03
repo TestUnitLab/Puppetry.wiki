@@ -1,4 +1,4 @@
-It is framework to test automatically Games
+It is framework to test automatically Games written in Unity3d
 
 ## How to set up the framework:
 # 0. PuppetContracts
