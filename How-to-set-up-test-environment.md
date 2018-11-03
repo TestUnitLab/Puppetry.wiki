@@ -7,6 +7,7 @@ Install nuget package of Puppetry.Puppeteer (it is shared nuget pages that locat
 ## Proxy server that joins **Puppeteer** and **UnityPlugin/Puppet**
 Run up published src of PuppetDriver by dotnet. Example: dotnet //pathToPublishedSolution/PuppetDriver.dll or build it by yourself and run it
 
+
 # UnityPlugin/Puppet
 ## Plugin for Unity to communicate with **PuppetDriver** and emulate interaction with a Game
 Copy **Puppet** folder from UnityPlugin and add it to Game's code base inside **Asset** folder.
