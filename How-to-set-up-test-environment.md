@@ -4,7 +4,7 @@ Install nuget package of Puppetry.Puppeteer (it is shared nuget pages that locat
 
 
 # PuppetDriver
-## Proxy server that joins **Puppeteer **and **UnityPlugin/Puppet**
+## Proxy server that joins **Puppeteer** and **UnityPlugin/Puppet**
 Run up published src of PuppetDriver by dotnet. Example: dotnet //pathToPublishedSolution/PuppetDriver.dll or build it by yourself and run it
 
 # UnityPlugin/Puppet
@@ -12,4 +12,4 @@ Run up published src of PuppetDriver by dotnet. Example: dotnet //pathToPublishe
 Copy **Puppet** folder from UnityPlugin and add it to Game's code base inside **Asset** folder.
 **Note:** Game should be launched after **PuppetDriver** is started as Puppet is connecting to **PuppetDriver**
 
-### Additional: you can use **UnityPlugin/Puppet** in Editor and Native Game. To use Puppet in Game, you should add GameObject with component "InGameApiClientLoader" to your scene. **InGameApiClientLoader** will set up communication between the Game and **PuppetDriver**
+**Additional**: you can use **UnityPlugin/Puppet** in Editor and Native Game. To use Puppet in Game, you should add GameObject with component "InGameApiClientLoader" to your scene. **InGameApiClientLoader** will set up communication between the Game and **PuppetDriver**
