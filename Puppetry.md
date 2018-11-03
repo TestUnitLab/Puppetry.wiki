@@ -39,7 +39,7 @@ alternative
 
 a) use dotnet commands and run the solution
 
-Example: dotnet run /path_to_the_project/PuppetDriver/PuppetDriver/bin/$Configuration$/netcoreapp2.0/PuppetDriver.dll
+Example: dotnet /path_to_the_project/PuppetDriver/PuppetDriver/bin/$Configuration$/netcoreapp2.0/PuppetDriver.dll
 
 Example of test
 Look at Puppeteer/PuppetTesting/PuppetTesting.cs It represent an example of tests
