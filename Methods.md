@@ -1,6 +1,5 @@
 # Configuration
 ## Static class that contains method to set supported configuration's settings
-**Note:** methods of the class are available only if tests are executed in UnityEditor
 * `static void Set(Settings setting, object value)` => Set setting and its value, that will be used by **Pupetry.Puppeteer**:
    * `BaseUrl` => base url of Puppetry.PuppetDriver endpoint that will be called by Puppetry.Puppeteer. Example: "http:\\localhost" or "http:\\127.0.0.1";
    * `Port` =>  port of  Puppetry.PuppetDriver endpoint that will be combined with BaseUrl and called by Puppetry.Puppeteer. Example: "7111";
