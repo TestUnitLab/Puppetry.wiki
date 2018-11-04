@@ -1,5 +1,6 @@
 # Editor Based testing
 [How To Set Up Puppetry Environment](https://github.com/GameUnitLab/Puppetry/wiki/How-to-set-up-test-environment)
+
 [Methods](https://github.com/GameUnitLab/Puppetry/wiki/Methods)
 
 0. Be sure that Puppetry.Puppeteer nuget package is installed 
