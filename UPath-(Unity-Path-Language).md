@@ -30,6 +30,12 @@ If you don't specify any property for the GameObject, than the Driver will find 
 
 You can clarify additional property of searched GameObject with `"[]"` after the name of the gameObject.
 
-[number] - index of searched GameObject. Example: `"/gameObjectName[1]"` - will find all gameObjects with name "gameObjectName" and take gameObject with index 1 in a collection.
+[number] - index of searched GameObject. Example: `"/gameObjectName[1]"` - will find all gameObjects with name "gameObjectName" and take gameObject with index 1 in the collection.
 
-[axe::{name}] - gameObject should have relation wiith gameObject in property according to Axe (parent, child, ancestor, descendant). Example: `"/gameObjectName[parent::parentName]"` - will find gameObjects with name "gameObjectName" and take first who has parent with name "parentName"t with name "parentName"
+[axe::{name}] - gameObject should have relation with gameObject in property according to Axe (parent, child, ancestor, descendant). Example: `"/gameObjectName[parent::parentName]"` - will find gameObjects with name "gameObjectName" and take first that has parent with name "parentName"t with name "parentName"
+
+[active] - gameObject should be active in hierarchy. Example: `"/gameObjectName[active]"` will find gameObjects with name "gameObjectName" and take first that is active in hierarchy
+
+[!active] - gameObject should be inactive in hierarchy. Example: `"/gameObjectName[!active]"` will find gameObjects with name "gameObjectName" and take first that is inactive in hierarchy
+
+**Note:** you can combine index and property in one UPath. Example: `"/gameObjectName[active][1]"` will find gameObjects with name "gameObjectName" and that are active in hierarchy and will take gameObject with index 1 in the collection
