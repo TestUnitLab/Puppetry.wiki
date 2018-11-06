@@ -54,6 +54,10 @@
 
 * `void SendKeys(string value)` => sets value to Input of the GameObject (gameObject.GetComponent<InputField>().text = value) that was found by set locator;
 
+* `void DragTo(GameObject toGameObject)` => emulate Drag from center of the game object to toGameObject center;
+
+* `void DragTo(ScreenCoordinates toCoordinates)` => emulate Drag from center of the game object to given screen coordinates;
+
 * `void Swipe(Constants.Directions direction)` => emulate Swipe to selected direction (Up, Down, Left or Right) from center of the gameObject that was found by set locator;
 
 * `string GetComponent(string component)` => returns json of given component. NoSuchGameObjectException may be occurred if the gameObject is not existed;
