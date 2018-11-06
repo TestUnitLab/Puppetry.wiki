@@ -38,4 +38,4 @@ You can clarify additional property of searched GameObject with `"[]"` after the
 
 `[!active]` - gameObject should be inactive in hierarchy. Example: `"/gameObjectName[!active]"` will find gameObjects with name "gameObjectName" and take first that is inactive in hierarchy
 
-**Note:** you can combine index and property in one UPath. Example: `"/gameObjectName[active][1]"` will find gameObjects with name "gameObjectName" and that are active in hierarchy and will take gameObject with index 1 in the collection
+**Note:** you can combine **index** and **condition** in one UPath. Example: `"/gameObjectName[active][1]"` will find gameObjects with name "gameObjectName" and that are active in hierarchy and will take gameObject with index 1 in the collection
