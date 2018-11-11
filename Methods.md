@@ -25,6 +25,15 @@
 ### Methods:
 * `static void MakeScreenshot(string fileName, string folderName)` => Make screenshot of a game and save it to Directory.GetCurrentDirectory() + folderName with name fileName.png. If folderName is not exist, than will create it;
 * `static void MakeScreenshot(string fullPath)` => Make screenshot if a game and save it to path that declared. fullPath argument should contant full path + name of the screenshot with resolution (like *.png). The method won't create folder if it isn't exist, so you should create by yourself;
+* `void DeletePlayerPref(string key)` => Delete PlayerPref by the key;
+* `void DeleteAllPlayerPrefs()` => Delete All PlayerPrefs;
+* `float GetFloatPlayerPref(string key)` => Get PlayerPref by the key with float value;
+* `int GetIntPlayerPref(string key)` => Get PlayerPref by the key with int value;
+* `string GetStringPlayerPref(string key)` => Get PlayerPref by the key with string value;
+* `void SetFloatPlayerPref(string key, float value)` => Set PlayerPref with the key and float value;
+* `void SetIntPlayerPref(string key, int value)` => Set PlayerPref with the key and int value;
+* `void SetStringPlayerPref(string key, string value)` => Set PlayerPref with the key and string value;
+* `bool PlayerPrefHasKey(string key)` => Check if PlayerPref with given key is exist;
 
 
 # GameObject
