@@ -3,7 +3,7 @@ UPath gives ability to find a GameObject with more complex expression, with more
 **## Structure of expression:**
 
 Every expression is started from `"/{rootName}"`, so it will be first element that we are looking for. This element should be active. Next elements that will be searching for, will be under the root element in the hierarchy.
-`Additional:` you can't use `contains` or `[<property>]` when describe root element.
+`Additional:` you can't use `contains()` or `[<property>]` when describe root element.
 
 Then you clarify name of GameObject that should be found next => "//nextGameObjectName". Note: you can clarify additional property of the GameObject with `"[]"`.
 
