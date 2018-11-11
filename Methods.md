@@ -9,6 +9,14 @@
    * `PollingStrategy` => Strategy that will be used in polling methods. Can be Constant (will check result with constant step time in 500 ms) or Progressive (will check result with progressive step time: 100, 200, 400, 800 and so on);
 
 
+# Driver
+## Static class that contains method to interact with PuppetDriver
+
+### Methods:
+* `void ReleaseSession()` => Release current session to make usage Editor be available for next test;
+* `void ReleaseAllSessions()` => Release all sessions, even from other threads. Useful in the end of run, or at the begging to be sure that all Editors will be available for next tests;
+
+
 # Editor
 ## Static class that contains method to interact with UnityEditor
 **Note:** methods of the class are available only if tests are executed in UnityEditor
@@ -20,7 +28,8 @@
 
 # Game
 ## Static class that contains method to interact with Game itself
-**Note:** methods of the class are available only if a Game is started. You can't use it in Edit Mode of the Editor
+**Note:** methods of the class are available only if a Game is started. You can't use it in Edit Mode of the Editor.
+Will receive `PlayModeIsNotStartedException` exception if it was called in EditMode or PlayMode was not really started yet.
 
 ### Methods:
 * `static void MakeScreenshot(string fileName, string folderName)` => Make screenshot of a game and save it to Directory.GetCurrentDirectory() + folderName with name fileName.png. If folderName is not exist, than will create it;
@@ -39,6 +48,8 @@
 # GameObject
 ## Class that contains method to interact with a GameObject
 **Note:** use this class to interact with some GameObject of the application
+methods of the class are available only if a Game is started. You can't use it in Edit Mode of the Editor.
+Will receive `PlayModeIsNotStartedException` exception if it was called in EditMode or PlayMode was not really started yet, except while `FindBy`** methods or initializing `new` instant.
 
 ### Methods:
 * `GameObject FindByUPath(string upath)` => Sets Upath locator that will be used to find the GameObject and return its instance;
