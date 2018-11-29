@@ -5,7 +5,10 @@ Install nuget package of Puppetry.Puppeteer (it is shared nuget pages that locat
 
 # PuppetDriver
 ## Proxy server that joins **Puppeteer** and **UnityPlugin/Puppet**
-Run up published src of PuppetDriver by dotnet. Example: dotnet //pathToPublishedSolution/PuppetDriver.dll or build it by yourself and run it
+Run up published src of PuppetDriver by dotnet. 
+Example: 
+`dotnet //pathToPublishedSolution/PuppetDriver.dll `
+or build it by yourself and run it
 
 
 # UnityPlugin/Puppet
