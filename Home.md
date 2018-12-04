@@ -1,5 +1,5 @@
 # Puppetry
-## It is framework to test automatically Games written in Unity3d
+## It is framework for automated testing of Games written in Unity3d game engine
 
 
 ## Components:
