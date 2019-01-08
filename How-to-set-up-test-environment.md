@@ -3,14 +3,14 @@
 Install nuget package of Puppetry.Puppeteer (it is shared nuget pages that located on nuget.org) to your test solution or add reference to Puppeteer.dll (that can be builded by yourself). 
 
 
-# PuppetDriver
+# PuppetryDriver
 ## Proxy server that joins **Puppeteer** and **UnityPlugin/Puppet**
-Run up published src of PuppetDriver by dotnet. 
+Run up published src of PuppetryDriver by dotnet. 
 Example: 
 
-`dotnet //pathToPublishedSolution/PuppetDriver.dll `
+`dotnet //pathToPublishedSolution/PuppetryDriver.dll `
 or build it by yourself and run it
-PuppetDriver supports commandline arguments on the start:
+PuppetryDriver supports commandline arguments on the start:
 * `--baseurl "http:\\your.custom.url.or.ip"` - set custom base url for REST Server that responsible for communication with Puppeteer;
 * `--port 7777` - set custom port url for REST Server that responsible for communication with Puppeteer;
 
