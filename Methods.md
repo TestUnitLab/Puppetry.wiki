@@ -58,6 +58,8 @@ Will receive `PlayModeIsNotStartedException` exception if it was called in EditM
 
 * `GameObject FindByNameAndParent(string root, string name, string parent)` => Sets root element, parent element and name of the GameObject. Unity will search for root element (should be active in hierarchy), then will search for parent name (could be active and inactive in hierarchy + parent is descendant) and finally will search for GameObject with given name (could be active and inactive in hierarchy + the gameObject is descendant of parent element);
 
+* `GameObject FindRalative(string upath)` => Sets Upath locator where root is given element and searching by upath will be started from that gameObject;
+
 * `bool Exists` => property that returns result if the GameObject is exist in the hierarchy;
 
 * `bool IsActiveInHierarchy` => property that returns result if the GameObject is active in the hierarchy. NoSuchGameObjectException may be occurred if the gameObject is not existed. Need to be sure that the element is exist, before check if it is active in hierarchy to avoid `NoSuchGameObjectException`;
