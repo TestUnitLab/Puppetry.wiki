@@ -31,6 +31,6 @@ menuLabel.Should(Be.ActiveInHierarchy);`
 
 
 # Game Based testing
-1. Add GameObject with component "InGameApiClientLoader" to start connection with **Puppetry.PuppetDriver**
+1. Add GameObject with component "InGameApiClientLoader" to start connection with **Puppetry.PuppetryDriver**
 2. Launch the game to initialize Puppet of Puppetry.
 3. Write scenario of test that want to execute (to stop and to start game again, you should launch it on the device/platform again). It is more difficult to write isolated tests
