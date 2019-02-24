@@ -43,6 +43,7 @@ Will receive `PlayModeIsNotStartedException` exception if it was called in EditM
 * `void SetIntPlayerPref(string key, int value)` => Set PlayerPref with the key and int value;
 * `void SetStringPlayerPref(string key, string value)` => Set PlayerPref with the key and string value;
 * `bool PlayerPrefHasKey(string key)` => Check if PlayerPref with given key is exist;
+* `void ExecuteCustomMethod(string method, string value = null)` => Execute custom script that is implemented in //UnityPlugins/Puppet/Custom/CustomDriverHandler.cs;
 
 
 # GameObject
