@@ -29,7 +29,7 @@
 # Game
 ## Static class that contains method to interact with Game itself
 **Note:** methods of the class are available only if a Game is started. You can't use it in Edit Mode of the Editor.
-Will receive `PlayModeIsNotStartedException` exception if it was called in EditMode or PlayMode was not really started yet.
+Will receive `MainThreadUnavailableException` exception if it was called in EditMode or PlayMode was not really started yet.
 
 ### Methods:
 * `static void MakeScreenshot(string fileName, string folderName)` => Make screenshot of a game and save it to Directory.GetCurrentDirectory() + folderName with name fileName.png. If folderName is not exist, than will create it;
@@ -50,7 +50,7 @@ Will receive `PlayModeIsNotStartedException` exception if it was called in EditM
 ## Class that contains method to interact with a GameObject
 **Note:** use this class to interact with some GameObject of the application
 methods of the class are available only if a Game is started. You can't use it in Edit Mode of the Editor.
-Will receive `PlayModeIsNotStartedException` exception if it was called in EditMode or PlayMode was not really started yet, except while `FindBy`** methods or initializing `new` instant.
+Will receive `MainThreadUnavailableException` exception if it was called in EditMode or PlayMode was not really started yet, except while `FindBy`** methods or initializing `new` instant.
 
 ### Methods:
 * `GameObject FindByUPath(string upath)` => Sets Upath locator that will be used to find the GameObject and return its instance;
