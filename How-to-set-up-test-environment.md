@@ -11,8 +11,9 @@ Example:
 `dotnet //pathToPublishedSolution/PuppetryDriver.dll `
 or build it by yourself and run it
 PuppetryDriver supports commandline arguments on the start:
-* `--baseurl "http:\\your.custom.url.or.ip"` - set custom base url for REST Server that responsible for communication with Puppeteer;
-* `--port 7777` - set custom port url for REST Server that responsible for communication with Puppeteer;
+* `--puppeteerurl "http:\\your.custom.url.or.ip"` - set custom base url for REST Server that responsible for communication with Puppeteer;
+* `--puppeteerport 7777` - set custom port url for REST Server that responsible for communication with Puppeteer;
+* `--puppetport 6111` - set custom port for Tcp Socket Server that responsible for communication with Puppet;
 
 
 # UnityPlugin/Puppet
