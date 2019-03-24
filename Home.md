@@ -14,3 +14,6 @@ It's plugin for UnityEditor
 
 ### 3. PuppetryDriver
 It's a proxy system that connects our tests (Puppeteer) and the Game itself (UnityPlugin/Puppet) 
+
+### Slack channel
+puppetry-help.slack.com
