@@ -89,7 +89,7 @@ Will receive `MainThreadUnavailableException` exception if it was called in Edit
 
 * `ScreenCoordinates GetCoordinates()` => returns 2d coordinates of the gameObject. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
 
-* `void ExecuteCustomMethod(string method, string value = null)` => Execute custom script that is implemented in //UnityPlugins/Puppet/Custom/CustomDriverHandler.cs;
+* `string ExecuteCustomMethod(string method, string value = null)` => Execute custom script that is implemented in //UnityPlugins/Puppet/Custom/CustomDriverHandler.cs;
 
 * `void Should(Condition condition, int timeoutMs)` => Checks with set timeout a condition (like Should(Be.ActiveInHierarchy)). Will wait timeoutMs until given conditon is fulfilled or timeoutMs has expired;
 * `void Should(Condition condition)` => calls _void Should(Condition condition, int timeoutMs)_ and uses Configuration.TimeoutMs as set timeoutMs;
