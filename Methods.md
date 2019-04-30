@@ -34,6 +34,8 @@ Will receive `MainThreadUnavailableException` exception if it was called in Edit
 ### Methods:
 * `static void MakeScreenshot(string fileName, string folderName)` => Make screenshot of a game and save it to Directory.GetCurrentDirectory() + folderName with name fileName.png. If folderName is not exist, than will create it;
 * `static void MakeScreenshot(string fullPath)` => Make screenshot if a game and save it to path that declared. fullPath argument should contant full path + name of the screenshot with resolution (like *.png). The method won't create folder if it isn't exist, so you should create by yourself;
+* `static string GetSceneName()` => Returns name of active scene;
+* `static void OpenScene(string sceneName)` => Open scene by name;
 * `void DeletePlayerPref(string key)` => Delete PlayerPref by the key;
 * `void DeleteAllPlayerPrefs()` => Delete All PlayerPrefs;
 * `float GetFloatPlayerPref(string key)` => Get PlayerPref by the key with float value;
