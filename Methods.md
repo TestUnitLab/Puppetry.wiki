@@ -85,6 +85,8 @@ Will receive `MainThreadUnavailableException` exception if it was called in Edit
 
 * `void Swipe(Constants.Directions direction)` => emulate Swipe to selected direction (Up, Down, Left or Right) from center of the gameObject that was found by set locator;
 
+* `string GetSpriteName()` => returns name of sprite in SpriteRenderer component. `NoSuchComponentException` may be occurred if the component is not added to the GameObject;
+
 * `string GetComponent(string component)` => returns json of given component. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
 
 * `ScreenCoordinates GetCoordinates()` => returns 2d coordinates of the gameObject. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
