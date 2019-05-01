@@ -15,5 +15,8 @@ It's plugin for UnityEditor
 ### 3. PuppetryDriver
 It's a proxy system that connects our tests (Puppeteer) and the Game itself (UnityPlugin/Puppet) 
 
+### Example
+https://github.com/TestUnitLab/Examples repository with examples of The Puppetry usage
+
 ### Slack channel
 puppetry-help.slack.com
