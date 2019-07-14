@@ -45,6 +45,7 @@ Will receive `MainThreadUnavailableException` exception if it was called in Edit
 * `void SetIntPlayerPref(string key, int value)` => Set PlayerPref with the key and int value;
 * `void SetStringPlayerPref(string key, string value)` => Set PlayerPref with the key and string value;
 * `bool PlayerPrefHasKey(string key)` => Check if PlayerPref with given key is exist;
+* `void SetTimeScale(float timeScale)` => Change Time.timeScale in the game;
 * `void ExecuteCustomMethod(string method, string value = null)` => Execute custom script that is implemented in //UnityPlugins/Puppet/Custom/CustomDriverHandler.cs;
 
 
@@ -74,6 +75,8 @@ Will receive `MainThreadUnavailableException` exception if it was called in Edit
 * `bool IsGraphicClickable` => property that returns result if the GameObject is clickable, checking Graphically (the gameObject is on the screen and Ui.Graphic.RayCast is hit the element first, so no other UI element is overlap the gameObject). `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
 
 * `int Count` => returns number of GameObjects with given locator, if any gameObject was found, Count would be 0;
+* `ScreenCoordinates Coordinates` => returns 2d coordinates of the gameObject. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
+* `string Info` => returns detail info about the gameObject in json format;
 
 * `void Click()` => emulates Click on first gameObject that was found by set locator. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
 
@@ -88,8 +91,6 @@ Will receive `MainThreadUnavailableException` exception if it was called in Edit
 * `string GetSpriteName()` => returns name of sprite in SpriteRenderer component. `NoSuchComponentException` may be occurred if the component is not added to the GameObject;
 
 * `string GetComponent(string component)` => returns json of given component. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
-
-* `ScreenCoordinates GetCoordinates()` => returns 2d coordinates of the gameObject. `NoSuchGameObjectException` may be occurred if the gameObject is not existed;
 
 * `string ExecuteCustomMethod(string method, string value = null)` => Execute custom script that is implemented in //UnityPlugins/Puppet/Custom/CustomDriverHandler.cs;
 
